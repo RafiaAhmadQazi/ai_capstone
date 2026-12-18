@@ -35,3 +35,4 @@ Allowed common types include:
 - Keep documentation consistent with the actual project.
 - Explain meaningful changes briefly.
 - Ask before deleting files or making destructive changes.
+- Review documentation before suggesting project changes.
