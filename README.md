@@ -35,6 +35,6 @@ Examples:
 - `feat: add a new project feature`
 
 ## Author
-Add your name here.
+Rafia
 This repository follows Conventional Commits for version control.
 Project documentation is maintained alongside the source code.
