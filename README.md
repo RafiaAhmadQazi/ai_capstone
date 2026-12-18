@@ -36,3 +36,4 @@ Examples:
 
 ## Author
 Add your name here.
+This repository follows Conventional Commits for version control.
