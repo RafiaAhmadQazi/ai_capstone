@@ -37,3 +37,4 @@ Examples:
 ## Author
 Add your name here.
 This repository follows Conventional Commits for version control.
+Project documentation is maintained alongside the source code.
